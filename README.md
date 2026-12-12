@@ -26,7 +26,7 @@
 ## <img src="https://i.imgur.com/g4uAchW.gif" width="30" /> ABOUT ME
 💬 Ask me anything: (xaytrong2002@gmail.com)
 ## Quote of the day:
-<em>&quot;Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.&quot;</em> <br>
-— Buddha
+<em>&quot;If you think adventure is dangerous, try routine; it is lethal.&quot;</em> <br>
+— Paulo Coelho
 
 ⚡ Fun fact: <em><strong>No pain, no gain</strong></em>
